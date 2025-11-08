@@ -1,6 +1,13 @@
 {
     "$schema": "https://schemas.platformatic.dev/@platformatic/nest/3.17.0.json",
-    "application": {
-        "basePath": "/api"
+    "runtime": {
+        "logger": {
+            "level": "{PLT_SERVER_LOGGER_LEVEL}"
+        },
+        "server": {
+            "hostname": "{PLT_SERVER_HOSTNAME}",
+            "port": "{PORT}"
+        },
+        "managementApi": "{PLT_MANAGEMENT_API}"
     }
 }
